@@ -1,0 +1,17 @@
+.env
+.env.*
+.npmrc
+.gitconfig
+.git-credentials
+.netrc
+.ssh/
+.codex/
+.config/
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+node_modules/
+.DS_Store
